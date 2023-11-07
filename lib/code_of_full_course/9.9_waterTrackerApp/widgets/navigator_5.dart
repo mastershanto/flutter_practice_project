@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_practice_project/widgets/list_view_builder_1.dart';
-import 'package:flutter_practice_project/widgets/grid_view_builder_1.dart';
+
+import 'grid_view_builder_1.dart';
+import 'list_view_builder_1.dart';
+
+
 class MyNavigator extends StatelessWidget {
+  const MyNavigator({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Column(

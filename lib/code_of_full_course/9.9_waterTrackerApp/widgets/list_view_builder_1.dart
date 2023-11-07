@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_practice_project/widgets/alert_message_1.dart';
-import 'package:flutter_practice_project/widgets/my_items_1.dart';
-import 'package:flutter_practice_project/widgets/list_view_1.dart';
-import 'package:flutter_practice_project/widgets/text_field.dart';
-import 'package:flutter_practice_project/widgets/grid_view_builder_1.dart';
+
+import '../../11.0_liveClass(1,2,3)_crudApp_updated_m11/widgets/alert_message_1.dart';
+import '../../11.0_liveClass(1,2,3)_crudApp_updated_m11/widgets/grid_view_builder_1.dart';
+import '../../11.0_liveClass(1,2,3)_crudApp_updated_m11/widgets/my_items_1.dart';
 
 
 class ListViewBuilder_6 extends StatelessWidget {
